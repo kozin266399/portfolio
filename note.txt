@@ -1,0 +1,167 @@
+<div className="relative w-full max-w-md h-6 bg-gray-300
+rounded-full overflow-hidden">
+    <div
+        className="absolute h-full bg-blue-600 transition-all duration-300"
+        style={{ width: `${progress}%` }}
+    ></div>
+</div>
+<p className="mt-2 text-lg font-semibold">{progress}%</p>
+<button
+    onClick={increaseProgress}
+    className="mt-4 bg-blue-500 text-white py-2 px-4 rounded-lg 
+    hover:bg-blue-600 transition-colors"
+>
+    Increase Progress
+</button>
+---------------
+For progress-striped style code
+
+ bg-[linear-gradient(45deg,rgba(255,255,255,.15)_25%,transparent_25%,transparent_50%,rgba(255,255,255,.15)_50%,rgba(255,255,255,.15)_75%,transparent_75%,transparent)] bg-[length:1rem_1rem]
+
+{/* Progress Style One */}
+<div className="w-full h-4 bg-gray-200 rounded-full overflow-hidden dark:bg-gray-700 border-foreground">
+    <div className="h-6 bg-blue-600 h-full transition-all duration-300 rounded-full w-90 progress-striped"></div>
+</div>
+{/* Progress Style Two */}
+{/* <!-- 25% Progress Bar --> */}
+<div className="relative w-full w-full my-6">
+    {/* <!-- အပေါ်ဘက် အလင်းတန်း (Top Glow Line) --> */}
+    <div className="absolute -top-2.5 left-6 right-6 h-[1.5px] bg-gradient-to-r from-transparent via-emerald-300/70 to-transparent blur-[0.5px]"></div>
+    
+    {/* <!-- အဓိက ဘောင် (Main Container) --> */}
+    <div className="relative h-9 w-full rounded-full border-2 border-emerald-400/80 bg-custom p-1 flex items-center shadow-[0_0_15px_rgba(16,185,129,0.25)]">
+        {/* <!-- အစိမ်းရောင် အရောင်ဖြည့်အပိုင်း (Gradient Fill) --> */}
+        <div className="h-full w-85 rounded-l-full bg-gradient-to-r from-transparent via-emerald-500/60 to-emerald-400 transition-all duration-500"></div>
+        {/* <!-- ရာခိုင်နှုန်း စာသား (Percentage Text) --> */}
+        <span class="ml-2.5 text-xs font-semibold text-white tracking-wider">50%</span>
+    </div>
+
+    {/* <!-- အောက်ဘက် အလင်းတန်း (Bottom Glow Line) --> */}
+    <div className="absolute -bottom-2.5 left-6 right-6 h-[1.5px] bg-gradient-to-r from-transparent via-emerald-300/70 to-transparent blur-[0.5px]"></div>
+</div>
+{/* Progress Style Three */}
+<div class=" bg-gradient-to-b from-[#3b3836] via-[#242220] to-[#141312] flex items-center justify-center p-6 border-glow rounded-xl">
+
+    <div class="w-full max-w-2xl space-y-5">
+        {/* <!-- ခေါင်းစဉ် (Title) --> */}
+        <h2 class="text-3xl font-serif font-bold text-white tracking-wide drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)] mb-6">
+        Technical Skills
+        </h2>
+
+        {/* <!-- Skill Item 1: HTML (94%) --> */}
+        <div class="flex items-center justify-between px-6 py-3.5 rounded-md bg-gradient-to-b from-[#333333] via-[#1c1c1c] to-[#0d0d0d] border-t border-white/20 border-b border-black shadow-[0_6px_12px_rgba(0,0,0,0.75)]">
+        {/* <!-- Skill Name --> */}
+        <span class="w-24 text-right pr-6 text-sm font-medium text-gray-200 tracking-wider">HTML</span>
+        
+        {/* <!-- ချိုင့်ဝင်နေသော Progress Track --> */}
+        <div class="flex-1 h-2.5 bg-[#121212] rounded-full p-[1.5px] shadow-[inset_0_2px_4px_rgba(0,0,0,0.95),0_1px_0_rgba(255,255,255,0.12)]">
+            {/* <!-- အစိမ်းပြာရောင် Fill Bar --> */}
+            <div class="h-full rounded-full bg-gradient-to-b from-[#4fd1c5] via-[#14b8a6] to-[#0f766e] shadow-[0_0_8px_rgba(20,184,166,0.6),inset_0_1px_1px_rgba(255,255,255,0.5)] w-100"></div>
+        </div>
+        
+        {/* <!-- Percentage --> */}
+        <span class="w-16 text-right text-sm font-medium text-gray-200">94%</span>
+        </div>
+    </div>
+</div>
+------------------
+{/* Progress Common style */}
+<div class="glass flex items-center justify-center p-6 border-glow rounded-2xl my-5">
+
+    <div class="w-full max-w-2xl space-y-5">
+        
+        {/* <!-- ခေါင်းစဉ် (Title) --> */}
+        <h2 className="text-2xl font-serif font-bold text-white tracking-wide drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]">
+        Technical Skills
+        </h2>
+        <div class="HTML">
+            {/* <!-- အပေါ်ဘက် အလင်းတန်း (Top Glow Line) --> */}
+            <div className="absolute relative -top-0.5 left-6 right-6 h-[2px] bg-gradient-to-r from-transparent via-emerald-300/20 to-transparent blur-[0.5px]"></div>
+
+            {/* <!-- Skill Item 1: HTML (94%) --> */}
+            <div className="flex h-5 items-center justify-between px-6 py-3.5 rounded-md bg-gradient-to-b from-[#333333] via-[#1c1c1c] to-[#0d0d0d] border-2 border-emerald-400/40 shadow-[0_0_15px_rgba(16,185,129,0.25)]">
+        
+            {/* <!-- Skill Name --> */}
+            <span className="w-30 text-center text-sm font-medium text-gray-200 tracking-wider">HTML</span>
+            
+            <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden dark:bg-gray-700 border-foreground">
+                {/* full width 123 */}
+                <div className="bg-blue-700 h-full transition-all duration-300 rounded-full w-116 progress-striped"></div> 
+            </div>
+            
+            {/* <!-- Percentage --> */}
+            <span className="w-16 text-right text-sm font-medium text-gray-200">95%</span>
+
+            </div>
+            {/* <!-- အောက်ဘက် အလင်းတန်း (Bottom Glow Line) --> */}
+            <div className="absolute relative -bottom-0.5 left-6 right-6 h-[2px] bg-gradient-to-r from-transparent via-emerald-300/20 to-transparent blur-[0.5px]"></div>
+        </div>
+        <div class="Bootstrap">
+            {/* <!-- အပေါ်ဘက် အလင်းတန်း (Top Glow Line) --> */}
+            <div className="absolute relative -top-0.5 left-6 right-6 h-[2px] bg-gradient-to-r from-transparent via-emerald-300/20 to-transparent blur-[0.5px]"></div>
+
+            {/* <!-- Skill Item 1: HTML (94%) --> */}
+            <div className="flex h-5 items-center justify-between px-6 py-3.5 rounded-md bg-gradient-to-b from-[#333333] via-[#1c1c1c] to-[#0d0d0d] border-2 border-emerald-400/40 shadow-[0_0_15px_rgba(16,185,129,0.25)]">
+        
+            {/* <!-- Skill Name --> */}
+            <span className="w-30 text-center text-sm font-medium text-gray-200 tracking-wider">Bootstrap</span>
+            
+            <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden dark:bg-gray-700 border-foreground">
+                {/* full width 123 */}
+                <div className="bg-green-700 h-full transition-all duration-300 rounded-full w-110 progress-striped"></div> 
+            </div>
+            
+            {/* <!-- Percentage --> */}
+            <span className="w-16 text-right text-sm font-medium text-gray-200">90%</span>
+
+            </div>
+            {/* <!-- အောက်ဘက် အလင်းတန်း (Bottom Glow Line) --> */}
+            <div className="absolute relative -bottom-0.5 left-6 right-6 h-[2px] bg-gradient-to-r from-transparent via-emerald-300/20 to-transparent blur-[0.5px]"></div>
+        </div>
+        <div class="JavaScript">
+            {/* <!-- အပေါ်ဘက် အလင်းတန်း (Top Glow Line) --> */}
+            <div className="absolute relative -top-0.5 left-6 right-6 h-[2px] bg-gradient-to-r from-transparent via-emerald-300/20 to-transparent blur-[0.5px]"></div>
+
+            {/* <!-- Skill Item 1: HTML (94%) --> */}
+            <div className="flex h-5 items-center justify-between px-6 py-3.5 rounded-md bg-gradient-to-b from-[#333333] via-[#1c1c1c] to-[#0d0d0d] border-2 border-emerald-400/40 shadow-[0_0_15px_rgba(16,185,129,0.25)]">
+        
+            {/* <!-- Skill Name --> */}
+            <span className="w-30 text-center text-sm font-medium text-gray-200 tracking-wider">JavaScript</span>
+            
+            <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden dark:bg-gray-700 border-foreground">
+                {/* full width 123 */}
+                <div className="bg-red-700 h-full transition-all duration-300 rounded-full w-97 progress-striped"></div> 
+            </div>
+            
+            {/* <!-- Percentage --> */}
+            <span className="w-16 text-right text-sm font-medium text-gray-200">85%</span>
+
+            </div>
+            {/* <!-- အောက်ဘက် အလင်းတန်း (Bottom Glow Line) --> */}
+            <div className="absolute relative -bottom-0.5 left-6 right-6 h-[2px] bg-gradient-to-r from-transparent via-emerald-300/20 to-transparent blur-[0.5px]"></div>
+        </div>
+        <div class="Node.js">
+            {/* <!-- အပေါ်ဘက် အလင်းတန်း (Top Glow Line) --> */}
+            <div className="absolute relative -top-0.5 left-6 right-6 h-[2px] bg-gradient-to-r from-transparent via-emerald-300/20 to-transparent blur-[0.5px]"></div>
+
+            {/* <!-- Skill Item 1: HTML (94%) --> */}
+            <div className="flex h-5 items-center justify-between px-6 py-3.5 rounded-md bg-gradient-to-b from-[#333333] via-[#1c1c1c] to-[#0d0d0d] border-2 border-emerald-400/40 shadow-[0_0_15px_rgba(16,185,129,0.25)]">
+        
+            {/* <!-- Skill Name --> */}
+            <span className="w-30 text-center text-sm font-medium text-gray-200 tracking-wider">Node.js</span>
+            
+            <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden dark:bg-gray-700 border-foreground">
+                {/* full width 123 */}
+                <div className="bg-lime-700 h-full transition-all duration-300 rounded-full w-98 progress-striped"></div> 
+            </div>
+            
+            {/* <!-- Percentage --> */}
+            <span className="w-16 text-right text-sm font-medium text-gray-200">80%</span>
+
+            </div>
+            {/* <!-- အောက်ဘက် အလင်းတန်း (Bottom Glow Line) --> */}
+            <div className="absolute relative -bottom-0.5 left-6 right-6 h-[2px] bg-gradient-to-r from-transparent via-emerald-300/20 to-transparent blur-[0.5px]"></div>
+        </div>
+    </div>
+</div>
+-------------------------
